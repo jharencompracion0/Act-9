@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Product Details | CHAPPEE</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    /* PRODUCT PAGE STYLES */
+
+    .product-container {
+      padding: 15px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .product-wrapper {
+      background: white;
+      border-radius: 10px;
+      padding: 15px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    .product-main {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    .product-image img {
+      width: 100%;
+      border-radius: 8px;
+    }
+
+    .product-info h1 {
+      font-size: 20px;
+      margin-bottom: 10px;
+    }
+
+    .product-price {
+      font-size: 22px;
+      color: mediumpurple;
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+
+    .product-desc {
+      font-size: 14px;
+      color: #555;
+      margin-bottom: 15px;
+    }
+
+    .product-actions a {
+      display: block;
+      width: 100%;
+      padding: 12px;
+      margin-bottom: 10px;
+      text-align: center;
+      text-decoration: none;
+      border-radius: 5px;
+      font-weight: bold;
+    }
+
+    .add-cart {
+      background: mediumpurple;
+      color: white;
+    }
+
+    .add-cart:hover {
+      background: mediumpurple;
+    }
+
+    .buy-now {
+      border: 1px solid mediumpurple;
+      color: purple;
+    }
+
+    .buy-now:hover {
+      background: mediumpurple;
+    }
+
+    .product-details {
+      margin-top: 20px;
+    }
+
+    .product-details h3 {
+      font-size: 16px;
+      margin-bottom: 8px;
+    }
+
+    .product-details ul {
+      font-size: 14px;
+      padding-left: 18px;
+    }
+
+    @media (min-width: 768px) {
+      .product-main {
+        flex-direction: row;
+        gap: 30px;
+      }
+
+      .product-image,
+      .product-info {
+        flex: 1;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+  <div class="logo">CHAPPEE</div>
+  <input type="text" class="search" placeholder="Search products...">
+  <div class="icons">
+    <a href="cart.html">🛒</a>
+    <a href="login.html">👤</a>
+    <a href="Act 9.html">🏠</a>
+  </div>
+</header>
+
+<!-- PRODUCT DETAILS -->
+<section class="product-container">
+  <div class="product-wrapper">
+
+    <div class="product-main">
+      <!-- IMAGE -->
+      <div class="product-image">
+        <img src="Shoes.jpg" alt="Shoes">
+      </div>
+
+      <!-- INFO -->
+      <div class="product-info">
+        <h1>Shoes</h1>
+        <p class="product-price">₱899</p>
+        <p class="product-desc">
+        High-quality natural materials like full-grain leather, genuine suede, and durable rubber are more long-lasting than synthetic substitutes.
+        </p>
+
+        <div class="product-actions">
+          <a href="cart.html" class="add-cart">Add to Cart</a>
+          <a href="checkout.html" class="buy-now">Buy Now</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- DETAILS -->
+    <div class="product-details">
+      <h3>Product Details</h3>
+      <ul>
+        <li>Longevity: Typically lasts 2-3 times longer than shoes made with faux leather, polyester, or plastic-based materials.</li>
+        <li>Comfort: Natural materials adapt to the
+wearer's foot shape over time and regulate temperature better, reducing sweating and discomfort.</li>
+        <li>Sustainability: Biodegradable and sourced from renewable or responsibly managed resources, minimizing environmental impact compared to petroleum-based synthetics.</li>
+        <li>Appearance: Ages beautifully, with subtle
+changes in texture and color that add character, rather than deteriorating or looking worn out.</li>
+        
+      </ul>
+    </div>
+
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <p>© 2026 CHAPPEE. All rights reserved.</p>
+</footer>
+
+</body>
+</html>

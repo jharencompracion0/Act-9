@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Cart | CHAPPEE</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    /* CART PAGE SPECIFIC STYLES */
+
+    .cart-container {
+      padding: 15px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    .cart-title {
+      font-size: 22px;
+      margin-bottom: 15px;
+    }
+
+    .cart-item {
+      display: flex;
+      gap: 12px;
+      background: skyblue;
+      padding: 10px;
+      border-radius: 8px;
+      margin-bottom: 12px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+
+    .cart-item img {
+      width: 80px;
+      border-radius: 5px;
+    }
+
+    .cart-info {
+      flex: 1;
+    }
+
+    .cart-info h4 {
+      font-size: 15px;
+      margin-bottom: 5px;
+    }
+
+    .cart-price {
+      color: mediumpurple;
+      font-weight: bold;
+      margin-bottom: 8px;
+    }
+
+    .cart-actions a {
+      font-size: 13px;
+      color: purple;
+      text-decoration: none;
+      margin-right: 10px;
+    }
+
+    .cart-summary {
+      background: skyblue;
+      padding: 15px;
+      border-radius: 8px;
+      margin-top: 20px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+
+    .summary-row {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 10px;
+    }
+
+    .checkout-link {
+      display: block;
+      width: 100%;
+      padding: 10px;
+      background: mediumpurple;
+      color: rebeccapurple;
+      text-align: center;
+      text-decoration: none;
+      border-radius: 5px;
+      font-weight: bold;
+    }
+
+    .checkout-link:hover {
+      background: purple;
+    }
+
+    @media (min-width: 768px) {
+      .cart-item img {
+        width: 100px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+  <div class="logo">CHAPPEE</div></div>
+  <input type="text" class="search" placeholder="Search products...">
+  <div class="icons">
+    <a href="cart.html">🛒</a>
+    <a href="login.html">👤</a>
+    <a href="Act 9.html">🏠</a>
+  </div>
+</header>
+
+<!-- CART CONTENT -->
+<section class="cart-container">
+  <h2 class="cart-title">My Cart</h2>
+
+  <!-- ITEM 1 -->
+  <div class="cart-item">
+    <img src="Shoes.jpg" alt="Shoes">
+    <div class="cart-info">
+      <h4>Shoes</h4>
+      <p class="cart-price">₱899</p>
+      <div class="cart-actions">
+        <a href="#">Remove</a>
+        <a href="index.html">View Product</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ITEM 2 -->
+  <div class="cart-item">
+    <img src="Charger.jpg" alt="Charger">
+    <div class="cart-info">
+      <h4>Charger</h4>
+      <p class="cart-price">₱350</p>
+      <div class="cart-actions">
+        <a href="#">Remove</a>
+        <a href="index.html">View Product</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- SUMMARY -->
+  <div class="cart-summary">
+    <div class="summary-row">
+      <span>Subtotal</span>
+      <strong>₱1,249</strong>
+    </div>
+    <div class="summary-row">
+      <span>Shipping</span>
+      <strong>₱64</strong>
+    </div>
+    <div class="summary-row">
+      <span>Total</span>
+      <strong>₱1,313</strong>
+    </div>
+
+    <a href="checkout.html" class="checkout-link">Proceed to Checkout</a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <p>© 2026 CHAPPEE. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
